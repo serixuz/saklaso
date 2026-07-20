@@ -27,7 +27,7 @@ function include(str1, str2) {
   return result;
 }
 
-include('hello', 'helo');
+console.log(include('hello', 'helo'));
 
 // 4
 const myPow = function (num, pow) {
