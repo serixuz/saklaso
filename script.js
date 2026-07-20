@@ -21,10 +21,10 @@ const fahrenheitToCelsius = function (f) {
 console.log(fahrenheitToCelsius(120));
 
 // 3
-const include = function (str1, str2) {
-  let result = str1 === str2;
+function include(str1, str2) {
+  const result = str1.includes(str2);
   alert(result);
-};
+}
 
 include('hello', 'helo');
 
