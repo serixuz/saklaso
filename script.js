@@ -24,6 +24,7 @@ console.log(fahrenheitToCelsius(120));
 function include(str1, str2) {
   const result = str1.includes(str2);
   alert(result);
+  return result;
 }
 
 include('hello', 'helo');
